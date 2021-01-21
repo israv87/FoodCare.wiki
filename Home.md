@@ -22,7 +22,7 @@ Desarrollar un sistema para la clasificación y entrega de donaciones a personas
 
 A raíz de la pandemia del covid-19 sus funciones se han incrementado ya que al estar muchas personas encerradas en sus hogares necesitan de alimentos para subsistir afortunadamente existen organizaciones sin fines de lucro encargadas de realizar la entrega de kits de alimentos a las personas más vulnerables.
 
-La tarea se ha vuelto tan grande que se ha vuelto un proceso caótico, por ello el Director de la organización ha solicitado al departamento de Informática que se desarrolle una aplicación donde se pueda organizar la ayuda.
+La tarea se ha vuelto tan grande que se ha vuelto un proceso caótico, por ello se tiene la necesidad de desarrolle una aplicación donde se pueda organizar la ayuda recolectada.
 
 La aplicación deberá permitir el registro de personas que soliciten ayuda, así como también personas que deseen donar productos básicos, se podrá visualizar los datos de las personas vulnerables que la entidad ya tiene guardada en sus bases de datos. 
 
