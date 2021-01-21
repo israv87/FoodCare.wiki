@@ -36,16 +36,16 @@ Cómo existe un número limitado de kits se cuenta con una organización según 
 
 **Requisitos**
 
-**Req1.** Registro de donantes y beneficiarios por nombres, cédula, direccion, celular, en el caso de beneficiarios el número de integrantes de la familia y fecha.
+**RF1.** Registro de donantes y beneficiarios por nombres, cédula, direccion, celular, en el caso de beneficiarios el número de integrantes de la familia y fecha.
 
-**Req2.** Listar y permitir Crud de beneficiarios.: El aplicativo mostrará la lista de las beneficiarios y  sus  datos para las entregas, así como eliminar o modificar sus datos.
+**RF2.** Listar y permitir Crud de beneficiarios.: El aplicativo mostrará la lista de las beneficiarios y  sus  datos para las entregas, así como eliminar o modificar sus datos.
 
-**Req3.** Registrar donaciones por alimentos específicos con una lista ya establecida de productos (arroz, fideo, avena, aceite, lenteja, azúcar, cocoa, sal, atún, leche en polvo y quinua)
+**RF3.** Registrar donaciones por alimentos específicos con una lista ya establecida de productos (arroz, fideo, avena, aceite, lenteja, azúcar, cocoa, sal, atún, leche en polvo y quinua)
 
-**Req4.** Organizar kits: El aplicativo permitirá organizar los kits de ayuda en base a las donaciones que se registren.
+**RF4.** Organizar kits: El aplicativo permitirá organizar los kits de ayuda en base a las donaciones que se registren.
 
-**Req5.** Generar informe de entregas: El aplicativo genera un informe con los kits creados y las respectivas entregas realizadas o pendientes.
+**RF5.** Generar informe de entregas: El aplicativo genera un informe con los kits creados y las respectivas entregas realizadas o pendientes.
 
-**Req6.** Registrar entregas: El aplicativo permite registrar las entregas realizadas a los beneficiarios que solicitaron ayuda.
+**RF6.** Registrar entregas: El aplicativo permite registrar las entregas realizadas a los beneficiarios que solicitaron ayuda.
 
 
