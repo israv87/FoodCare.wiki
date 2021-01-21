@@ -46,6 +46,6 @@ Cómo existe un número limitado de kits se cuenta con una organización según 
 
 **Req6.** Generar informe de entregas: El aplicativo genera un informe con los kits creados y las respectivas entregas realizadas o pendientes.
 
-**Req9.** Registrar entregas: El aplicativo permite registrar las entregas realizadas a los beneficiarios que solicitaron ayuda.
+**Req7.** Registrar entregas: El aplicativo permite registrar las entregas realizadas a los beneficiarios que solicitaron ayuda.
 
 
