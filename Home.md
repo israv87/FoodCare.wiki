@@ -26,7 +26,7 @@ A raíz de la pandemia del covid-19 sus funciones se han incrementado ya que al 
 
 La tarea se ha vuelto tan grande que se ha vuelto un proceso caótico, por ello se tiene la necesidad de desarrolle una aplicación donde se pueda organizar la ayuda recolectada.
 
-La aplicación deberá permitir el registro de personas que soliciten ayuda, así como también personas que deseen donar productos básicos, se podrá visualizar los datos de las personas vulnerables que la entidad ya tiene guardada en sus bases de datos. 
+La aplicación deberá permitir el registro de personas que soliciten ayuda, así como también personas que deseen donar productos básicos. 
 
 Cada kit alimenticio está compuesto de arroz, fideo, avena, aceite, lenteja, azúcar, cocoa, sal, atún, leche en polvo y quinua. 
 
