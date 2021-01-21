@@ -8,6 +8,7 @@
 
 * Jairo Valle
 * Ramiro Vivanco
+* Jorge Ulloa
 
 **Objetivos:**
 
