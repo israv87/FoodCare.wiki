@@ -40,7 +40,7 @@ Cómo existe un número limitado de kits se cuenta con una organización según 
 
 **Req2.** Listar y permitir Crud de beneficiarios.: El aplicativo mostrará la lista de las beneficiarios y  sus  datos para las entregas, así como eliminar o modificar sus datos.
 
-**Req3.** Registrar donaciones: El aplicativo permitirá registrar las donaciones que se recolectan.
+**Req3.** Registrar donaciones por alimentos específicos: El aplicativo permitirá registrar las donaciones que se recolectan con una lista ya establecida de productos.
 
 **Req4.** Organizar kits: El aplicativo permitirá organizar los kits de ayuda en base a las donaciones que se registren.
 
