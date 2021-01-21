@@ -32,4 +32,20 @@ Los kits son organizados en el centro de acopio. Se cuenta con un inventario el 
 
 Cómo existe un número limitado de kits se cuenta con una organización según la prioridad que puede ser acorde a:  edad, número de integrantes o sector económico. El aplicativo debe notificar a los usuarios la fecha en que se realizará la entrega.
 
+**Requisitos**
+
+**Req1.** Registrar donantes y beneficiarios: El aplicativo permitirá registrar los donantes y beneficiarios.
+
+**Req2.** Cambiar estado Donante/Necesitado: Si un usuario se registró como donante el aplicativo debe permitir su cambio a beneficiarios si lo solicita.
+
+**Req3.** Listar direcciones de personas vulnerables.: El aplicativo mostrará la lista de las beneficiarios y  sus  datos para las entregas.
+
+**Req4.** Registrar donaciones: El aplicativo permitirá registrar las donaciones que se recolectan.
+
+**Req5.** Organizar kits: El aplicativo permitirá organizar los kits de ayuda en base a las donaciones que se registren.
+
+**Req6.** Generar informe de entregas: El aplicativo genera un informe con los kits creados y las respectivas entregas realizadas o pendientes.
+
+**Req9.** Registrar entregas: El aplicativo permite registrar las entregas realizadas a los beneficiarios que solicitaron ayuda.
+
 
