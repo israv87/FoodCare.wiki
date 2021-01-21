@@ -36,18 +36,16 @@ Cómo existe un número limitado de kits se cuenta con una organización según 
 
 **Requisitos**
 
-**Req1.** Registrar donantes y beneficiarios: El aplicativo permitirá registrar los donantes y beneficiarios.
+**Req1.** Registro de donantes y beneficiarios por nombres, direccion, celular, en el caso de beneficiarios el número de integrantes de la familia y fecha.
 
-**Req2.** Cambiar estado Donante/Necesitado: Si un usuario se registró como donante el aplicativo debe permitir su cambio a beneficiarios si lo solicita.
+**Req2.** Listar direcciones de personas vulnerables.: El aplicativo mostrará la lista de las beneficiarios y  sus  datos para las entregas.
 
-**Req3.** Listar direcciones de personas vulnerables.: El aplicativo mostrará la lista de las beneficiarios y  sus  datos para las entregas.
+**Req3.** Registrar donaciones: El aplicativo permitirá registrar las donaciones que se recolectan.
 
-**Req4.** Registrar donaciones: El aplicativo permitirá registrar las donaciones que se recolectan.
+**Req4.** Organizar kits: El aplicativo permitirá organizar los kits de ayuda en base a las donaciones que se registren.
 
-**Req5.** Organizar kits: El aplicativo permitirá organizar los kits de ayuda en base a las donaciones que se registren.
+**Req5.** Generar informe de entregas: El aplicativo genera un informe con los kits creados y las respectivas entregas realizadas o pendientes.
 
-**Req6.** Generar informe de entregas: El aplicativo genera un informe con los kits creados y las respectivas entregas realizadas o pendientes.
-
-**Req7.** Registrar entregas: El aplicativo permite registrar las entregas realizadas a los beneficiarios que solicitaron ayuda.
+**Req6.** Registrar entregas: El aplicativo permite registrar las entregas realizadas a los beneficiarios que solicitaron ayuda.
 
 
