@@ -30,15 +30,15 @@ La aplicación deberá permitir el registro de personas que soliciten ayuda, as�
 
 Cada kit alimenticio está compuesto de arroz, fideo, avena, aceite, lenteja, azúcar, cocoa, sal, atún, leche en polvo y quinua. 
 
-La aplicación permita la organización de los kits. Se cuenta con un inventario el cual es alimentado al verificar la entrega de una donación. 
+Los kits son organizados en el centro de acopio. Se cuenta con un inventario el cual es alimentado al verificar la entrega de una donación por parte de los empleados destinados a la recolección de estos. 
 
 Cómo existe un número limitado de kits se cuenta con una organización según la prioridad que puede ser acorde a:  edad, número de integrantes o sector económico. El aplicativo debe notificar a los usuarios la fecha en que se realizará la entrega.
 
 **Requisitos**
 
-**Req1.** Registro de donantes y beneficiarios por nombres, direccion, celular, en el caso de beneficiarios el número de integrantes de la familia y fecha.
+**Req1.** Registro de donantes y beneficiarios por nombres, cédula, direccion, celular, en el caso de beneficiarios el número de integrantes de la familia y fecha.
 
-**Req2.** Listar direcciones de personas vulnerables.: El aplicativo mostrará la lista de las beneficiarios y  sus  datos para las entregas.
+**Req2.** Listar y permitir Crud de beneficiarios.: El aplicativo mostrará la lista de las beneficiarios y  sus  datos para las entregas, así como eliminar o modificar sus datos.
 
 **Req3.** Registrar donaciones: El aplicativo permitirá registrar las donaciones que se recolectan.
 
