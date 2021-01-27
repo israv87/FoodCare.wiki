@@ -13,12 +13,12 @@
 **Objetivos:**
 
 * **Generales:**
-Desarrollar un sistema para la clasificación y entrega de donaciones a personas afectadas por la pandemia del Covid-19
+Desarrollar un sistema para la recepción y entrega de donaciones a personas afectadas por la pandemia del Covid-19
 
 * **Específicos:**
-* * Gestionar la recolección de donaciones
-* * Gestionar la creación de kits y su asignación a las personas beneficiadas 
-* * Gestionar las entregas realizadas
+* *  Registrar la recepción de donaciones
+* *  Gestionar la creación de kits y su asignación 
+* *  Verificar entregas realizadas
 
 **Contexto**
 
@@ -36,16 +36,15 @@ Cómo existe un número limitado de kits se cuenta con una organización según 
 
 **Requisitos**
 
-**RF1.** Registro de donantes y beneficiarios por nombres, cédula, direccion, celular, en el caso de beneficiarios el número de integrantes de la familia y fecha.
+**RF1.** Registro de donantes y beneficiarios por nombres, cédula, direccion, celular, fecha, en el caso de beneficiarios el número de integrantes de la familia
 
 **RF2.** Listar y permitir Crud de beneficiarios.: El aplicativo mostrará la lista de las beneficiarios y  sus  datos para las entregas, así como eliminar o modificar sus datos.
 
-**RF3.** Registrar donaciones por alimentos específicos con una lista ya establecida de productos (arroz, fideo, avena, aceite, lenteja, azúcar, cocoa, sal, atún, leche en polvo y quinua)
+**RF3.** Registrar productos donados mediante selección de una lista establecida (arroz, fideo, avena, aceite, lenteja, azúcar, cocoa, sal, atún, leche en polvo y quinua)
 
-**RF4.** Organizar kits: El aplicativo permitirá organizar los kits de ayuda en base a las donaciones que se registren.
+**RF4.** Organizar kits: Se contará con la lista de productos donados y se podrá crear un kit con los datos del beneficiario y productos asignados al mismo.
 
-**RF5.** Generar informe de entregas: El aplicativo genera un informe con los kits creados y las respectivas entregas realizadas o pendientes.
+**RF5.** Generar informea: El aplicativo genera un informe de donadores y kist asignados a un beneficiario
 
-**RF6.** Registrar entregas: El aplicativo permite registrar las entregas realizadas a los beneficiarios que solicitaron ayuda.
 
 
