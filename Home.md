@@ -24,6 +24,7 @@ Desarrollar un sistema para la recepción y entrega de donaciones a personas afe
 
 **Presentación del proyecto**
 https://youtu.be/1MQW5zVKc2U
+
 **Contexto**
 
 A raíz de la pandemia del covid-19 sus funciones se han incrementado ya que al estar muchas personas encerradas en sus hogares necesitan de alimentos para subsistir afortunadamente existen organizaciones sin fines de lucro encargadas de realizar la entrega de kits de alimentos a las personas más vulnerables.
